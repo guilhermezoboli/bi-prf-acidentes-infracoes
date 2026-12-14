@@ -1,0 +1,42 @@
+dimensao;ordem;padrao;grupo
+causa;1;pedestre;Pedestre
+causa;2;alcool|psicoativ;Álcool e drogas
+causa;3;velocidade incompativel|racha;Velocidade
+causa;4;dormindo|mal subito|suicidio|transtornos;Sono e saúde do condutor
+causa;5;atencao|reacao|celular;Desatenção e reação
+causa;6;distancia|frear;Distância de segurança
+causa;7;ultrapass|contramao|conversao|retorno|entre as faixas|manobra|preferencia|semaforo$|acessar a via|acesso irregular|desobediencia|transitar no acostamento|calcada|estacionar|farol da motocicleta;Manobra e desrespeito às normas
+causa;8;mecanic|pneu|freio|suspensao|carga|farois|modificacao|do veiculo;Falha do veículo
+causa;9;animais;Animais na pista
+causa;10;chuva|neblina|fumaca|fenomenos;Clima e fenômenos naturais
+causa;11;pista|via|pavimento|sinalizacao|acostamento|ilumina|curva|declive|obras|desvio|drenagem|semaforo|redutor|visibilidade|objeto|obstrucao|contencao|travessia|largura;Via e infraestrutura
+causa;99;.*;Outras
+tipo;1;colisao traseira|engavetamento;Colisão traseira
+tipo;2;colisao frontal|lateral sentido oposto;Colisão frontal
+tipo;3;colisao lateral|colisao transversal;Colisão lateral ou transversal
+tipo;4;colisao com objeto;Colisão com objeto
+tipo;5;saida de pista|saida de leito;Saída de pista
+tipo;6;tombamento|capotamento;Tombamento ou capotamento
+tipo;7;atropelamento de (pedestre|pessoa);Atropelamento de pedestre
+tipo;8;atropelamento de animal;Atropelamento de animal
+tipo;9;queda;Queda de ocupante ou veículo
+tipo;10;incendio;Incêndio
+tipo;99;.*;Outros
+condicao;1;ceu claro|^sol$;Céu claro ou sol
+condicao;2;nublado;Nublado
+condicao;3;chuva|garoa|granizo;Chuva
+condicao;4;nevoeiro|neblina;Nevoeiro ou neblina
+condicao;99;.*;Outras
+infracao;1;^218\b;Velocidade
+infracao;2;^(165(-[ab])?|276|277)\b;Álcool e drogas
+infracao;3;^(167|168|244)\b;Cinto, capacete e cadeirinha
+infracao;4;^(162|163|164|232)\b|^230 v$;Habilitação e documentação
+infracao;5;^231\b;Peso, dimensão e carga
+infracao;6;^230\b;Condição e equipamentos do veículo
+infracao;7;^(191|199|200|201|202|203)\b;Ultrapassagem
+infracao;8;^250\b;Faróis e iluminação
+infracao;9;^(181|182)\b;Estacionamento e parada
+infracao;10;^(195|208|209|210)\b;Desobediência e evasão
+infracao;11;^(169|252)\b;Comportamento do condutor
+infracao;12;^(184|185|186|187|188|192|193)\b;Circulação e posicionamento na via
+infracao;99;.*;Outras

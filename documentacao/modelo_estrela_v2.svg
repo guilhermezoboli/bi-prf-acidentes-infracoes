@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1090" viewBox="0 0 1900 1090" font-family="Segoe UI, Inter, Arial, sans-serif">
+<defs>
+<marker id="many" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M2,7 L12,1 M2,7 L12,7 M2,7 L12,13" stroke="#3E5670" stroke-width="1.4" fill="none"/></marker>
+<marker id="one" markerWidth="14" markerHeight="14" refX="0" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M5,2 L5,12 M9,2 L9,12" stroke="#3E5670" stroke-width="1.4" fill="none"/></marker>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0D2742" flood-opacity="0.12"/></filter>
+</defs>
+<rect width="1900" height="1090" fill="#F5F6F8"/>
+<text x="40" y="66" font-size="38" font-weight="700" fill="#0D2742">Modelo multidimensional — versão enxuta</text>
+<text x="40" y="104" font-size="20" fill="#6B7A8C">Constelação de fatos · 2 fatos · 9 dimensões (4 conformadas) · Acidentes e Infrações PRF 2015–2025</text>
+<rect x="40" y="118" width="1820" height="3" fill="#F2C230"/>
+<path d="M330,176 H352 V319.5 H400" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M330,347 H364 V340.5 H400" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M330,518 H376 V361.5 H400" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M800,176 H748 V235.5 H730" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M1120,176 H1138 V235.5 H1190" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M800,452 H760 V256.5 H730" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M1120,452 H1150 V256.5 H1190" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M800,623 H772 V277.5 H730" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M1120,623 H1162 V277.5 H1190" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M800,836 H784 V298.5 H730" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M1120,836 H1174 V298.5 H1190" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M1590,176 H1550 V319.5 H1520" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M1590,368 H1562 V340.5 H1520" fill="none" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<g filter="url(#sh)"><rect x="40" y="150" width="290" height="149" rx="6" fill="#FFFFFF" stroke="#B8C4D2" stroke-width="1"/></g>
+<path d="M40,156 a6,6 0 0 1 6,-6 h278 a6,6 0 0 1 6,6 v38 h-290 z" fill="#E6EDF5"/>
+<text x="54" y="172" font-size="16" font-weight="700" fill="#0D2742">D_CAUSA</text>
+<text x="54" y="188" font-size="10.5" fill="#6B7A8C">grão: causa do acidente</text>
+<rect x="52" y="206" width="24" height="14" rx="3" fill="#F2C230"/>
+<text x="64" y="217" font-size="9" font-weight="700" fill="#0D2742" text-anchor="middle">PK</text>
+<text x="84" y="217.5" font-size="12.5" font-weight="600" fill="#0D2742">sk_causa</text>
+<text x="84" y="238.5" font-size="12.5" font-weight="400" fill="#0D2742">causa_acidente</text>
+<text x="84" y="259.5" font-size="12.5" font-weight="400" fill="#0D2742">grupo_causa</text>
+<text x="318" y="259.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">de-para manual</text>
+<line x1="40" y1="269" x2="330" y2="269" stroke="#E1E6EC"/>
+<text x="54" y="287" font-size="10.5" fill="#6B7A8C"><tspan font-style="italic">hierarquia: </tspan><tspan font-weight="700" fill="#0D2742">Grupo › Causa</tspan></text>
+<g filter="url(#sh)"><rect x="40" y="321" width="290" height="149" rx="6" fill="#FFFFFF" stroke="#B8C4D2" stroke-width="1"/></g>
+<path d="M40,327 a6,6 0 0 1 6,-6 h278 a6,6 0 0 1 6,6 v38 h-290 z" fill="#E6EDF5"/>
+<text x="54" y="343" font-size="16" font-weight="700" fill="#0D2742">D_TIPO_ACIDENTE</text>
+<text x="54" y="359" font-size="10.5" fill="#6B7A8C">grão: tipo de acidente</text>
+<rect x="52" y="377" width="24" height="14" rx="3" fill="#F2C230"/>
+<text x="64" y="388" font-size="9" font-weight="700" fill="#0D2742" text-anchor="middle">PK</text>
+<text x="84" y="388.5" font-size="12.5" font-weight="600" fill="#0D2742">sk_tipo_acidente</text>
+<text x="84" y="409.5" font-size="12.5" font-weight="400" fill="#0D2742">tipo_acidente</text>
+<text x="84" y="430.5" font-size="12.5" font-weight="400" fill="#0D2742">grupo_tipo</text>
+<text x="318" y="430.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">de-para manual</text>
+<line x1="40" y1="440" x2="330" y2="440" stroke="#E1E6EC"/>
+<text x="54" y="458" font-size="10.5" fill="#6B7A8C"><tspan font-style="italic">hierarquia: </tspan><tspan font-weight="700" fill="#0D2742">Grupo › Tipo</tspan></text>
+<g filter="url(#sh)"><rect x="40" y="492" width="290" height="191" rx="6" fill="#FFFFFF" stroke="#B8C4D2" stroke-width="1"/></g>
+<path d="M40,498 a6,6 0 0 1 6,-6 h278 a6,6 0 0 1 6,6 v38 h-290 z" fill="#E6EDF5"/>
+<text x="54" y="514" font-size="16" font-weight="700" fill="#0D2742">D_CONDICAO</text>
+<text x="54" y="530" font-size="10.5" fill="#6B7A8C">junk · combinações de condições da via</text>
+<rect x="52" y="548" width="24" height="14" rx="3" fill="#F2C230"/>
+<text x="64" y="559" font-size="9" font-weight="700" fill="#0D2742" text-anchor="middle">PK</text>
+<text x="84" y="559.5" font-size="12.5" font-weight="600" fill="#0D2742">sk_condicao</text>
+<text x="84" y="580.5" font-size="12.5" font-weight="400" fill="#0D2742">condicao_meteorologica</text>
+<text x="318" y="580.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">agrupada</text>
+<text x="84" y="601.5" font-size="12.5" font-weight="400" fill="#0D2742">fase_dia</text>
+<text x="84" y="622.5" font-size="12.5" font-weight="400" fill="#0D2742">tracado_simplificado</text>
+<text x="318" y="622.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">Reta · Curva · Outros</text>
+<text x="84" y="643.5" font-size="12.5" font-weight="400" fill="#0D2742">tipo_pista</text>
+<line x1="40" y1="653" x2="330" y2="653" stroke="#E1E6EC"/>
+<text x="54" y="671" font-size="10.5" fill="#6B7A8C"><tspan font-style="italic">hierarquia: </tspan><tspan font-weight="700" fill="#0D2742">sem hierarquia</tspan></text>
+<g filter="url(#sh)"><rect x="400" y="150" width="330" height="527" rx="6" fill="#FFFFFF" stroke="#B8C4D2" stroke-width="1"/></g>
+<path d="M400,156 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v38 h-330 z" fill="#0D2742"/>
+<rect x="400" y="150" width="5" height="44" fill="#F2C230"/>
+<text x="414" y="172" font-size="16" font-weight="700" fill="#FFFFFF">F_ACIDENTE</text>
+<text x="414" y="188" font-size="10.5" fill="#C9D6E5">grão: 1 acidente · origem: datatran (anual)</text>
+<line x1="412" y1="213.5" x2="718" y2="213.5" stroke="#D5DCE5" stroke-dasharray="3,3"/>
+<rect x="539.4" y="206" width="51.2" height="13" fill="#FFFFFF"/>
+<text x="565.0" y="216.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="middle">chaves</text>
+<rect x="412" y="227" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="424" y="238" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="444" y="238.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_tempo</text>
+<text x="718" y="238.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">data_inversa</text>
+<rect x="412" y="248" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="424" y="259" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="444" y="259.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_hora</text>
+<text x="718" y="259.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">horario</text>
+<rect x="412" y="269" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="424" y="280" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="444" y="280.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_trecho</text>
+<text x="718" y="280.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">uf · br · km</text>
+<rect x="412" y="290" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="424" y="301" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="444" y="301.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_municipio</text>
+<text x="718" y="301.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">uf · municipio</text>
+<rect x="412" y="311" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="424" y="322" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="444" y="322.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_causa</text>
+<text x="718" y="322.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">causa_acidente</text>
+<rect x="412" y="332" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="424" y="343" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="444" y="343.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_tipo_acidente</text>
+<text x="718" y="343.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">tipo_acidente</text>
+<rect x="412" y="353" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="424" y="364" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="444" y="364.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_condicao</text>
+<text x="718" y="364.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">clima · fase · traçado · pista</text>
+<line x1="412" y1="381.5" x2="718" y2="381.5" stroke="#D5DCE5" stroke-dasharray="3,3"/>
+<rect x="523.9" y="374" width="82.2" height="13" fill="#FFFFFF"/>
+<text x="565.0" y="384.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="middle">degeneradas</text>
+<rect x="412" y="395" width="24" height="14" rx="3" fill="#E3E6EA"/>
+<text x="424" y="406" font-size="9" font-weight="700" fill="#4A5563" text-anchor="middle">DD</text>
+<text x="444" y="406.5" font-size="12.5" font-weight="400" fill="#0D2742">id_acidente</text>
+<text x="718" y="406.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">id</text>
+<rect x="412" y="416" width="24" height="14" rx="3" fill="#E3E6EA"/>
+<text x="424" y="427" font-size="9" font-weight="700" fill="#4A5563" text-anchor="middle">DD</text>
+<text x="444" y="427.5" font-size="12.5" font-weight="400" fill="#0D2742">latitude</text>
+<text x="718" y="427.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">vírgula → ponto</text>
+<rect x="412" y="437" width="24" height="14" rx="3" fill="#E3E6EA"/>
+<text x="424" y="448" font-size="9" font-weight="700" fill="#4A5563" text-anchor="middle">DD</text>
+<text x="444" y="448.5" font-size="12.5" font-weight="400" fill="#0D2742">longitude</text>
+<text x="718" y="448.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">vírgula → ponto</text>
+<line x1="412" y1="465.5" x2="718" y2="465.5" stroke="#D5DCE5" stroke-dasharray="3,3"/>
+<rect x="536.3" y="458" width="57.4" height="13" fill="#FFFFFF"/>
+<text x="565.0" y="468.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="middle">medidas</text>
+<text x="424" y="490.5" font-size="14" font-weight="700" fill="#1F5A8C" text-anchor="middle">Σ</text>
+<text x="444" y="490.5" font-size="12.5" font-weight="400" fill="#0D2742">mortos</text>
+<text x="424" y="511.5" font-size="14" font-weight="700" fill="#1F5A8C" text-anchor="middle">Σ</text>
+<text x="444" y="511.5" font-size="12.5" font-weight="400" fill="#0D2742">feridos_graves</text>
+<text x="424" y="532.5" font-size="14" font-weight="700" fill="#1F5A8C" text-anchor="middle">Σ</text>
+<text x="444" y="532.5" font-size="12.5" font-weight="400" fill="#0D2742">feridos_leves</text>
+<text x="424" y="553.5" font-size="14" font-weight="700" fill="#1F5A8C" text-anchor="middle">Σ</text>
+<text x="444" y="553.5" font-size="12.5" font-weight="400" fill="#0D2742">pessoas</text>
+<text x="424" y="574.5" font-size="14" font-weight="700" fill="#1F5A8C" text-anchor="middle">Σ</text>
+<text x="444" y="574.5" font-size="12.5" font-weight="400" fill="#0D2742">veiculos</text>
+<text x="424" y="595.5" font-size="14" font-weight="700" fill="#1F5A8C" text-anchor="middle">Σ</text>
+<text x="444" y="595.5" font-size="12.5" font-weight="400" fill="#0D2742">flag_com_vitima</text>
+<text x="718" y="595.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">0/1 · ETL</text>
+<text x="424" y="616.5" font-size="14" font-weight="700" fill="#1F5A8C" text-anchor="middle">Σ</text>
+<text x="444" y="616.5" font-size="12.5" font-weight="400" fill="#0D2742">flag_grave</text>
+<text x="718" y="616.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">0/1 · ETL</text>
+<text x="424" y="637.5" font-size="14" font-weight="700" fill="#1F5A8C" text-anchor="middle">Σ</text>
+<text x="444" y="637.5" font-size="12.5" font-weight="400" fill="#0D2742">flag_fatal</text>
+<text x="718" y="637.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">0/1 · ETL</text>
+<line x1="400" y1="647" x2="730" y2="647" stroke="#E1E6EC"/>
+<text x="414" y="665" font-size="11" font-weight="700" fill="#0D2742">≈ 0,7 milhão de linhas (2015–2025, estimado)</text>
+<g filter="url(#sh)"><rect x="800" y="150" width="320" height="254" rx="6" fill="#FFFFFF" stroke="#B8C4D2" stroke-width="1"/></g>
+<path d="M800,156 a6,6 0 0 1 6,-6 h308 a6,6 0 0 1 6,6 v38 h-320 z" fill="#1F5A8C"/>
+<text x="814" y="172" font-size="16" font-weight="700" fill="#FFFFFF">D_TEMPO</text>
+<text x="814" y="188" font-size="10.5" fill="#C9D6E5">grão: dia · 2015–2025 · 4.018 linhas</text>
+<rect x="812" y="206" width="24" height="14" rx="3" fill="#F2C230"/>
+<text x="824" y="217" font-size="9" font-weight="700" fill="#0D2742" text-anchor="middle">PK</text>
+<text x="844" y="217.5" font-size="12.5" font-weight="600" fill="#0D2742">sk_tempo</text>
+<text x="1108" y="217.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">aaaammdd</text>
+<text x="844" y="238.5" font-size="12.5" font-weight="400" fill="#0D2742">data</text>
+<text x="844" y="259.5" font-size="12.5" font-weight="400" fill="#0D2742">dia · dia_semana · dia_semana_num</text>
+<text x="1108" y="259.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">ordenação</text>
+<text x="844" y="280.5" font-size="12.5" font-weight="400" fill="#0D2742">mes · nome_mes</text>
+<text x="844" y="301.5" font-size="12.5" font-weight="400" fill="#0D2742">trimestre · semestre · ano</text>
+<text x="844" y="322.5" font-size="12.5" font-weight="400" fill="#0D2742">fim_de_semana</text>
+<text x="1108" y="322.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">S/N</text>
+<text x="844" y="343.5" font-size="12.5" font-weight="400" fill="#0D2742">feriado · nome_feriado</text>
+<text x="1108" y="343.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">nacionais</text>
+<text x="844" y="364.5" font-size="12.5" font-weight="400" fill="#0D2742">periodo</text>
+<text x="1108" y="364.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">pré · pandemia · pós</text>
+<line x1="800" y1="374" x2="1120" y2="374" stroke="#E1E6EC"/>
+<text x="814" y="392" font-size="10.5" fill="#6B7A8C"><tspan font-style="italic">hierarquia: </tspan><tspan font-weight="700" fill="#0D2742">Ano › Semestre › Trimestre › Mês › Dia</tspan></text>
+<g filter="url(#sh)"><rect x="800" y="426" width="320" height="149" rx="6" fill="#FFFFFF" stroke="#B8C4D2" stroke-width="1"/></g>
+<path d="M800,432 a6,6 0 0 1 6,-6 h308 a6,6 0 0 1 6,6 v38 h-320 z" fill="#1F5A8C"/>
+<text x="814" y="448" font-size="16" font-weight="700" fill="#FFFFFF">D_HORA</text>
+<text x="814" y="464" font-size="10.5" fill="#C9D6E5">grão: hora cheia · 24 linhas</text>
+<rect x="812" y="482" width="24" height="14" rx="3" fill="#F2C230"/>
+<text x="824" y="493" font-size="9" font-weight="700" fill="#0D2742" text-anchor="middle">PK</text>
+<text x="844" y="493.5" font-size="12.5" font-weight="600" fill="#0D2742">sk_hora</text>
+<text x="844" y="514.5" font-size="12.5" font-weight="400" fill="#0D2742">hora</text>
+<text x="1108" y="514.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">0–23</text>
+<text x="844" y="535.5" font-size="12.5" font-weight="400" fill="#0D2742">faixa_horaria · faixa_ordem</text>
+<text x="1108" y="535.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">madrugada…noite</text>
+<line x1="800" y1="545" x2="1120" y2="545" stroke="#E1E6EC"/>
+<text x="814" y="563" font-size="10.5" fill="#6B7A8C"><tspan font-style="italic">hierarquia: </tspan><tspan font-weight="700" fill="#0D2742">Faixa horária › Hora</tspan></text>
+<g filter="url(#sh)"><rect x="800" y="597" width="320" height="191" rx="6" fill="#FFFFFF" stroke="#B8C4D2" stroke-width="1"/></g>
+<path d="M800,603 a6,6 0 0 1 6,-6 h308 a6,6 0 0 1 6,6 v38 h-320 z" fill="#1F5A8C"/>
+<text x="814" y="619" font-size="16" font-weight="700" fill="#FFFFFF">D_TRECHO</text>
+<text x="814" y="635" font-size="10.5" fill="#C9D6E5">grão: trecho de 10 km (UF + BR)</text>
+<rect x="812" y="653" width="24" height="14" rx="3" fill="#F2C230"/>
+<text x="824" y="664" font-size="9" font-weight="700" fill="#0D2742" text-anchor="middle">PK</text>
+<text x="844" y="664.5" font-size="12.5" font-weight="600" fill="#0D2742">sk_trecho</text>
+<text x="844" y="685.5" font-size="12.5" font-weight="400" fill="#0D2742">regiao · uf</text>
+<text x="844" y="706.5" font-size="12.5" font-weight="400" fill="#0D2742">br</text>
+<text x="1108" y="706.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">texto → inteiro</text>
+<text x="844" y="727.5" font-size="12.5" font-weight="400" fill="#0D2742">km_inicio · km_fim</text>
+<text x="1108" y="727.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">floor(km/10)·10</text>
+<text x="844" y="748.5" font-size="12.5" font-weight="400" fill="#0D2742">trecho_label</text>
+<text x="1108" y="748.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">BR-101/ES km 250–260</text>
+<line x1="800" y1="758" x2="1120" y2="758" stroke="#E1E6EC"/>
+<text x="814" y="776" font-size="10.5" fill="#6B7A8C"><tspan font-style="italic">hierarquia: </tspan><tspan font-weight="700" fill="#0D2742">Região › UF › BR › Trecho</tspan></text>
+<g filter="url(#sh)"><rect x="800" y="810" width="320" height="170" rx="6" fill="#FFFFFF" stroke="#B8C4D2" stroke-width="1"/></g>
+<path d="M800,816 a6,6 0 0 1 6,-6 h308 a6,6 0 0 1 6,6 v38 h-320 z" fill="#1F5A8C"/>
+<text x="814" y="832" font-size="16" font-weight="700" fill="#FFFFFF">D_MUNICIPIO</text>
+<text x="814" y="848" font-size="10.5" fill="#C9D6E5">grão: município (nome normalizado)</text>
+<rect x="812" y="866" width="24" height="14" rx="3" fill="#F2C230"/>
+<text x="824" y="877" font-size="9" font-weight="700" fill="#0D2742" text-anchor="middle">PK</text>
+<text x="844" y="877.5" font-size="12.5" font-weight="600" fill="#0D2742">sk_municipio</text>
+<text x="844" y="898.5" font-size="12.5" font-weight="400" fill="#0D2742">uf</text>
+<text x="844" y="919.5" font-size="12.5" font-weight="400" fill="#0D2742">municipio</text>
+<text x="1108" y="919.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">maiúsc., sem acento</text>
+<text x="844" y="940.5" font-size="12.5" font-weight="400" fill="#0D2742">local_mapa</text>
+<text x="1108" y="940.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">“Município, UF, Brasil”</text>
+<line x1="800" y1="950" x2="1120" y2="950" stroke="#E1E6EC"/>
+<text x="814" y="968" font-size="10.5" fill="#6B7A8C"><tspan font-style="italic">hierarquia: </tspan><tspan font-weight="700" fill="#0D2742">UF › Município</tspan></text>
+<g filter="url(#sh)"><rect x="1190" y="150" width="330" height="317" rx="6" fill="#FFFFFF" stroke="#B8C4D2" stroke-width="1"/></g>
+<path d="M1190,156 a6,6 0 0 1 6,-6 h318 a6,6 0 0 1 6,6 v38 h-330 z" fill="#0D2742"/>
+<rect x="1190" y="150" width="5" height="44" fill="#F2C230"/>
+<text x="1204" y="172" font-size="16" font-weight="700" fill="#FFFFFF">F_INFRACAO</text>
+<text x="1204" y="188" font-size="10.5" fill="#C9D6E5">grão: 1 linha da fonte (≈ 1 auto) · origem: infrações (mensal)</text>
+<line x1="1202" y1="213.5" x2="1508" y2="213.5" stroke="#D5DCE5" stroke-dasharray="3,3"/>
+<rect x="1329.4" y="206" width="51.2" height="13" fill="#FFFFFF"/>
+<text x="1355.0" y="216.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="middle">chaves</text>
+<rect x="1202" y="227" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="1214" y="238" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="1234" y="238.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_tempo</text>
+<text x="1508" y="238.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">data da infração</text>
+<rect x="1202" y="248" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="1214" y="259" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="1234" y="259.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_hora</text>
+<text x="1508" y="259.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">hora da infração</text>
+<rect x="1202" y="269" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="1214" y="280" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="1234" y="280.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_trecho</text>
+<text x="1508" y="280.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">uf · br · km</text>
+<rect x="1202" y="290" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="1214" y="301" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="1234" y="301.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_municipio</text>
+<text x="1508" y="301.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">uf · município</text>
+<rect x="1202" y="311" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="1214" y="322" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="1234" y="322.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_infracao</text>
+<text x="1508" y="322.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">enquadramento · descrição</text>
+<rect x="1202" y="332" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="1214" y="343" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="1234" y="343.5" font-size="12.5" font-weight="400" fill="#0D2742">sk_veiculo</text>
+<text x="1508" y="343.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">espécie</text>
+<line x1="1202" y1="360.5" x2="1508" y2="360.5" stroke="#D5DCE5" stroke-dasharray="3,3"/>
+<rect x="1326.3" y="353" width="57.4" height="13" fill="#FFFFFF"/>
+<text x="1355.0" y="363.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="middle">medidas</text>
+<text x="1214" y="385.5" font-size="14" font-weight="700" fill="#1F5A8C" text-anchor="middle">Σ</text>
+<text x="1234" y="385.5" font-size="12.5" font-weight="400" fill="#0D2742">qtd_infracoes</text>
+<text x="1508" y="385.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">coluna Qtd (2021+) ou 1</text>
+<text x="1214" y="406.5" font-size="14" font-weight="700" fill="#1F5A8C" text-anchor="middle">Σ</text>
+<text x="1234" y="406.5" font-size="12.5" font-weight="400" fill="#0D2742">flag_com_abordagem</text>
+<text x="1508" y="406.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">0/1 · ETL</text>
+<text x="1214" y="427.5" font-size="14" font-weight="700" fill="#1F5A8C" text-anchor="middle">Σ</text>
+<text x="1234" y="427.5" font-size="12.5" font-weight="400" fill="#0D2742">flag_radar</text>
+<text x="1508" y="427.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">0/1 · derivada no ETL</text>
+<line x1="1190" y1="437" x2="1520" y2="437" stroke="#E1E6EC"/>
+<text x="1204" y="455" font-size="11" font-weight="700" fill="#0D2742">≈ 35 milhões de linhas (2015–2025, estimado)</text>
+<g filter="url(#sh)"><rect x="1590" y="150" width="280" height="170" rx="6" fill="#FFFFFF" stroke="#B8C4D2" stroke-width="1"/></g>
+<path d="M1590,156 a6,6 0 0 1 6,-6 h268 a6,6 0 0 1 6,6 v38 h-280 z" fill="#E6EDF5"/>
+<text x="1604" y="172" font-size="16" font-weight="700" fill="#0D2742">D_INFRACAO</text>
+<text x="1604" y="188" font-size="10.5" fill="#6B7A8C">grão: enquadramento + descrição</text>
+<rect x="1602" y="206" width="24" height="14" rx="3" fill="#F2C230"/>
+<text x="1614" y="217" font-size="9" font-weight="700" fill="#0D2742" text-anchor="middle">PK</text>
+<text x="1634" y="217.5" font-size="12.5" font-weight="600" fill="#0D2742">sk_infracao</text>
+<text x="1634" y="238.5" font-size="12.5" font-weight="400" fill="#0D2742">enquadramento</text>
+<text x="1634" y="259.5" font-size="12.5" font-weight="400" fill="#0D2742">descricao_infracao</text>
+<text x="1634" y="280.5" font-size="12.5" font-weight="400" fill="#0D2742">grupo_infracao</text>
+<text x="1858" y="280.5" font-size="10" font-style="italic" fill="#6B7A8C" text-anchor="end">de-para manual</text>
+<line x1="1590" y1="290" x2="1870" y2="290" stroke="#E1E6EC"/>
+<text x="1604" y="308" font-size="10.5" fill="#6B7A8C"><tspan font-style="italic">hierarquia: </tspan><tspan font-weight="700" fill="#0D2742">Grupo › Infração</tspan></text>
+<g filter="url(#sh)"><rect x="1590" y="342" width="280" height="128" rx="6" fill="#FFFFFF" stroke="#B8C4D2" stroke-width="1"/></g>
+<path d="M1590,348 a6,6 0 0 1 6,-6 h268 a6,6 0 0 1 6,6 v38 h-280 z" fill="#E6EDF5"/>
+<text x="1604" y="364" font-size="16" font-weight="700" fill="#0D2742">D_VEICULO</text>
+<text x="1604" y="380" font-size="10.5" fill="#6B7A8C">grão: espécie do veículo</text>
+<rect x="1602" y="398" width="24" height="14" rx="3" fill="#F2C230"/>
+<text x="1614" y="409" font-size="9" font-weight="700" fill="#0D2742" text-anchor="middle">PK</text>
+<text x="1634" y="409.5" font-size="12.5" font-weight="600" fill="#0D2742">sk_veiculo</text>
+<text x="1634" y="430.5" font-size="12.5" font-weight="400" fill="#0D2742">especie_veiculo</text>
+<line x1="1590" y1="440" x2="1870" y2="440" stroke="#E1E6EC"/>
+<text x="1604" y="458" font-size="10.5" fill="#6B7A8C"><tspan font-style="italic">hierarquia: </tspan><tspan font-weight="700" fill="#0D2742">sem hierarquia</tspan></text>
+<rect x="1590" y="500" width="280" height="246" rx="6" fill="#FFFFFF" stroke="#B8C4D2"/>
+<text x="1604" y="526" font-size="13" font-weight="700" fill="#0D2742">LEGENDA</text>
+<rect x="1604" y="544" width="26" height="14" rx="3" fill="#0D2742" stroke="#B8C4D2"/>
+<text x="1642" y="555" font-size="11" fill="#0D2742">Tabela fato</text>
+<rect x="1604" y="568" width="26" height="14" rx="3" fill="#1F5A8C" stroke="#B8C4D2"/>
+<text x="1642" y="579" font-size="11" fill="#0D2742">Dimensão conformada (2 fatos)</text>
+<rect x="1604" y="592" width="26" height="14" rx="3" fill="#E6EDF5" stroke="#B8C4D2"/>
+<text x="1642" y="603" font-size="11" fill="#0D2742">Dimensão exclusiva (1 fato)</text>
+<rect x="1605" y="616" width="24" height="14" rx="3" fill="#F2C230"/>
+<text x="1617" y="627" font-size="9" font-weight="700" fill="#0D2742" text-anchor="middle">PK</text>
+<text x="1642" y="627" font-size="11" fill="#0D2742">Chave substituta (sk = −1: Não informado)</text>
+<rect x="1605" y="640" width="24" height="14" rx="3" fill="#CFE0F1"/>
+<text x="1617" y="651" font-size="9" font-weight="700" fill="#1F5A8C" text-anchor="middle">FK</text>
+<text x="1642" y="651" font-size="11" fill="#0D2742">Chave estrangeira</text>
+<rect x="1605" y="664" width="24" height="14" rx="3" fill="#E3E6EA"/>
+<text x="1617" y="675" font-size="9" font-weight="700" fill="#4A5563" text-anchor="middle">DD</text>
+<text x="1642" y="675" font-size="11" fill="#0D2742">Dimensão degenerada</text>
+<text x="1617" y="700" font-size="14" font-weight="700" fill="#1F5A8C" text-anchor="middle">Σ</text>
+<text x="1642" y="699" font-size="11" fill="#0D2742">Medida aditiva (flags 0/1 somáveis)</text>
+<path d="M1602,719 H1634" stroke="#3E5670" stroke-width="1.4" marker-start="url(#one)" marker-end="url(#many)"/>
+<text x="1642" y="723" font-size="11" fill="#0D2742">1 dimensão : N linhas da fato</text>
+<text x="40" y="1066" font-size="12" fill="#6B7A8C">KPIs que cruzam acidentes e infrações (autuações por acidente grave, cobertura dos trechos críticos) usam apenas as dimensões conformadas: D_TEMPO, D_HORA, D_TRECHO e D_MUNICIPIO.</text>
+</svg>

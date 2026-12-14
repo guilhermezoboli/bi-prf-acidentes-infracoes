@@ -1,0 +1,3 @@
+arquivo;linha;tipo_erro;mensagem;conteudo
+dados/brutos/infracoes/extraidos/2024/infraçoes2024_12b.csv;195138;UNQUOTED VALUE;Value with unterminated quote found.;"
+""dd3dddff9cc17fe"";2024-12-21;""S"";""N/I"";""C"";""SC"";""101"";118;""ITAJAI"";""BR"";""PR"";""PASSAGEIRO"";""NISSAN"";""AUTOMOVEL"";""VERSA 16 UNIQUE XXX;58197;""Transitar com o veículo em acostamentos"";""art. 193"";2024-08-05;NA;""N/I"";9;0;0;1"

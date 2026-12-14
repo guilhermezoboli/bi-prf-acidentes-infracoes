@@ -1,0 +1,242 @@
+﻿base;layout;anos;coluna;linhas;pct_nulos;distintos_aprox;minimo;maximo
+acidentes;acidentes_L1;2015-2015;id;122161;0.00;116731;83298209;83481326
+acidentes;acidentes_L1;2015-2015;data_inversa;122161;0.00;354;2015-01-01;2015-12-31
+acidentes;acidentes_L1;2015-2015;dia_semana;122161;0.00;7;Domingo;Terça
+acidentes;acidentes_L1;2015-2015;horario;122161;0.00;1328;00:00:00;23:59:00
+acidentes;acidentes_L1;2015-2015;uf;122161;0.00;26;AC;TO
+acidentes;acidentes_L1;2015-2015;br;122161;0.00;116;0;80
+acidentes;acidentes_L1;2015-2015;km;122161;0.00;8471;0;999.9
+acidentes;acidentes_L1;2015-2015;municipio;122161;0.00;1788;ABADIA DE GOIAS;ZE DOCA
+acidentes;acidentes_L1;2015-2015;causa_acidente;122161;0.00;11;Animais na Pista;Velocidade incompatível
+acidentes;acidentes_L1;2015-2015;tipo_acidente;122161;0.00;16;Atropelamento de animal;Tombamento
+acidentes;acidentes_L1;2015-2015;classificacao_acidente;122161;0.00;5;(null);Sem Vítimas
+acidentes;acidentes_L1;2015-2015;fase_dia;122161;0.00;5;(null);Pleno dia
+acidentes;acidentes_L1;2015-2015;sentido_via;122161;0.00;2;Crescente;Decrescente
+acidentes;acidentes_L1;2015-2015;condicao_metereologica;122161;0.00;10;(null);Vento
+acidentes;acidentes_L1;2015-2015;tipo_pista;122161;0.00;4;(null);Simples
+acidentes;acidentes_L1;2015-2015;tracado_via;122161;0.00;4;(null);Reta
+acidentes;acidentes_L1;2015-2015;uso_solo;122161;0.00;3;(null);Urbano
+acidentes;acidentes_L1;2015-2015;ano;122161;0.00;1;2015;2015
+acidentes;acidentes_L1;2015-2015;pessoas;122161;0.00;52;1;9
+acidentes;acidentes_L1;2015-2015;mortos;122161;0.00;11;0;9
+acidentes;acidentes_L1;2015-2015;feridos_leves;122161;0.00;36;0;9
+acidentes;acidentes_L1;2015-2015;feridos_graves;122161;0.00;17;0;9
+acidentes;acidentes_L1;2015-2015;ilesos;122161;0.00;44;0;9
+acidentes;acidentes_L1;2015-2015;ignorados;122161;0.00;22;0;9
+acidentes;acidentes_L1;2015-2015;feridos;122161;0.00;42;0;9
+acidentes;acidentes_L1;2015-2015;veiculos;122161;0.00;14;1;9
+acidentes;acidentes_L2;2016-2016;id;96363;0.00;96417;36727;83529889
+acidentes;acidentes_L2;2016-2016;data_inversa;96363;0.00;369;01/01/16;31/12/16
+acidentes;acidentes_L2;2016-2016;dia_semana;96363;0.00;7;Domingo;Terça
+acidentes;acidentes_L2;2016-2016;horario;96363;0.00;1302;00:00:00;23:59:00
+acidentes;acidentes_L2;2016-2016;uf;96363;0.00;26;AC;TO
+acidentes;acidentes_L2;2016-2016;br;96363;0.00;115;0;80
+acidentes;acidentes_L2;2016-2016;km;96363;0.00;8537;0;999
+acidentes;acidentes_L2;2016-2016;municipio;96363;0.00;1795;ABADIA DE GOIAS;ZE DOCA
+acidentes;acidentes_L2;2016-2016;causa_acidente;96363;0.00;11;Animais na Pista;Velocidade incompatível
+acidentes;acidentes_L2;2016-2016;tipo_acidente;96363;0.00;16;Atropelamento de animal;Tombamento
+acidentes;acidentes_L2;2016-2016;classificacao_acidente;96363;0.00;4;Com Vítimas Fatais;Sem Vítimas
+acidentes;acidentes_L2;2016-2016;fase_dia;96363;0.00;4;Amanhecer;Pleno dia
+acidentes;acidentes_L2;2016-2016;sentido_via;96363;0.00;2;Crescente;Decrescente
+acidentes;acidentes_L2;2016-2016;condicao_metereologica;96363;0.00;9;Ceu Claro;Vento
+acidentes;acidentes_L2;2016-2016;tipo_pista;96363;0.00;3;Dupla;Simples
+acidentes;acidentes_L2;2016-2016;tracado_via;96363;0.00;3;Cruzamento;Reta
+acidentes;acidentes_L2;2016-2016;uso_solo;96363;0.00;2;Rural;Urbano
+acidentes;acidentes_L2;2016-2016;pessoas;96363;0.00;58;1;91
+acidentes;acidentes_L2;2016-2016;mortos;96363;0.00;10;0;9
+acidentes;acidentes_L2;2016-2016;feridos_leves;96363;0.00;33;0;9
+acidentes;acidentes_L2;2016-2016;feridos_graves;96363;0.00;15;0;9
+acidentes;acidentes_L2;2016-2016;ilesos;96363;0.00;48;0;9
+acidentes;acidentes_L2;2016-2016;ignorados;96363;0.00;20;0;9
+acidentes;acidentes_L2;2016-2016;feridos;96363;0.00;38;0;9
+acidentes;acidentes_L2;2016-2016;veiculos;96363;0.00;15;1;9
+acidentes;acidentes_L3;2017-2025;id;632713;0.00;643155;100;99999
+acidentes;acidentes_L3;2017-2025;data_inversa;632713;0.00;3295;2017-01-01;2025-12-31
+acidentes;acidentes_L3;2017-2025;dia_semana;632713;0.00;7;domingo;terça-feira
+acidentes;acidentes_L3;2017-2025;horario;632713;0.00;1417;00:00:00;23:59:00
+acidentes;acidentes_L3;2017-2025;uf;632713;0.00;26;AC;TO
+acidentes;acidentes_L3;2017-2025;br;632713;0.00;137;0;80
+acidentes;acidentes_L3;2017-2025;km;632713;0.00;10053;0;999,8
+acidentes;acidentes_L3;2017-2025;municipio;632713;0.00;2239;ABADIA DE GOIAS;ZE DOCA
+acidentes;acidentes_L3;2017-2025;causa_acidente;632713;0.00;93;Acessar a via sem observar a presença dos outros veículos;Área urbana sem a presença de local apropriado para a travessia de pedestres
+acidentes;acidentes_L3;2017-2025;tipo_acidente;632713;0.01;20;Atropelamento de Animal;Tombamento
+acidentes;acidentes_L3;2017-2025;classificacao_acidente;632713;0.00;4;Com Vítimas Fatais;Sem Vítimas
+acidentes;acidentes_L3;2017-2025;fase_dia;632713;0.00;4;Amanhecer;Pleno dia
+acidentes;acidentes_L3;2017-2025;sentido_via;632713;0.00;3;Crescente;Não Informado
+acidentes;acidentes_L3;2017-2025;condicao_metereologica;632713;0.00;10;Chuva;Vento
+acidentes;acidentes_L3;2017-2025;tipo_pista;632713;0.00;3;Dupla;Simples
+acidentes;acidentes_L3;2017-2025;tracado_via;632713;0.00;1347;Aclive;"Viaduto;Túnel;Interseção de Vias;Reta;Declive;Rotatória"
+acidentes;acidentes_L3;2017-2025;uso_solo;632713;0.00;2;Não;Sim
+acidentes;acidentes_L3;2017-2025;pessoas;632713;0.00;79;1;95
+acidentes;acidentes_L3;2017-2025;mortos;632713;0.00;20;0;9
+acidentes;acidentes_L3;2017-2025;feridos_leves;632713;0.00;51;0;9
+acidentes;acidentes_L3;2017-2025;feridos_graves;632713;0.00;31;0;9
+acidentes;acidentes_L3;2017-2025;ilesos;632713;0.00;69;0;9
+acidentes;acidentes_L3;2017-2025;ignorados;632713;0.00;30;0;9
+acidentes;acidentes_L3;2017-2025;feridos;632713;0.00;60;0;9
+acidentes;acidentes_L3;2017-2025;veiculos;632713;0.00;30;1;9
+acidentes;acidentes_L3;2017-2025;latitude;632713;0.00;327699;-0,009195;7,9089
+acidentes;acidentes_L3;2017-2025;longitude;632713;0.00;314433;-105,02929688;717
+acidentes;acidentes_L3;2017-2025;regional;632713;0.00;31;DG;UniPRF
+acidentes;acidentes_L3;2017-2025;delegacia;632713;0.00;156;DEL01-AC;SEOP-RR
+acidentes;acidentes_L3;2017-2025;uop;632713;0.00;445;DEL10/2-UOP02/BA;UOP08-DEL01-PR
+infracoes;infracoes_L1;2015-2016;dat_infracao;10993901;0.00;720;2015-01-01;2016-12-31
+infracoes;infracoes_L1;2015-2016;tip_abordagem;10993901;0.00;2;C;S
+infracoes;infracoes_L1;2015-2016;ind_assinou_auto;10993901;97.10;2;N;S
+infracoes;infracoes_L1;2015-2016;ind_veiculo_estrangeiro;10993901;0.00;2;N;S
+infracoes;infracoes_L1;2015-2016;ind_sentido_trafego;10993901;58.97;2;C;D
+infracoes;infracoes_L1;2015-2016;uf_placa;10993901;0.67;26;AC;TO
+infracoes;infracoes_L1;2015-2016;uf_infracao;10993901;0.00;26;AC;TO
+infracoes;infracoes_L1;2015-2016;num_br_infracao;10993901;0.00;139;0;80
+infracoes;infracoes_L1;2015-2016;num_km_infracao;10993901;0.00;1101;0;999
+infracoes;infracoes_L1;2015-2016;nom_municipio;10993901;0.00;2333;ABADIA DE GOIAS;ZE DOCA
+infracoes;infracoes_L1;2015-2016;descricao_abreviada;10993901;0.00;421;Abandonar na via objetos ou substâncias;Utilizar o pisca-alerta, exceto em imobilizações ou situações de emergência
+infracoes;infracoes_L1;2015-2016;enquadramento;10993901;0.00;225;162 I;277 § 3º c/
+infracoes;infracoes_L1;2015-2016;data_inicio_vigencia;10993901;0.45;21;2000-01-01;2016-11-01
+infracoes;infracoes_L1;2015-2016;data_fim_vigencia;10993901;10.80;8;2015-09-05;2016-10-31
+infracoes;infracoes_L1;2015-2016;med_realizada;10993901;34.45;15702;0.00;99999.00
+infracoes;infracoes_L1;2015-2016;med_considerada;10993901;34.45;15679;-0.03;99999.00
+infracoes;infracoes_L1;2015-2016;exc_verificado;10993901;34.44;9229;-0.03;9990.00
+infracoes;infracoes_L1;2015-2016;especie;10993901;20.74;7;CARGA;TRAÇÃO
+infracoes;infracoes_L1;2015-2016;nome_veiculo_marca;10993901;58.97;18;ASIA;YAMAHA
+infracoes;infracoes_L1;2015-2016;nom_modelo_veiculo;10993901;0.64;40386;	CITROEN/C3 120A;ônix 1.4mt lt
+infracoes;infracoes_L1;2015-2016;hora;10993901;0.00;86905;00:00:00;23:59:59
+infracoes;infracoes_L2;2017-2018;dat_infracao;13379992;0.00;745;2017-01-01;2018-12-31
+infracoes;infracoes_L2;2017-2018;tip_abordagem;13379992;0.00;2;C;S
+infracoes;infracoes_L2;2017-2018;ind_assinou_auto;13379992;99.73;1;S;S
+infracoes;infracoes_L2;2017-2018;ind_veiculo_estrangeiro;13379992;0.00;2;N;S
+infracoes;infracoes_L2;2017-2018;ind_sentido_trafego;13379992;53.77;2;C;D
+infracoes;infracoes_L2;2017-2018;uf_placa;13379992;1.21;27;AC;TO
+infracoes;infracoes_L2;2017-2018;uf_infracao;13379992;0.00;26;AC;TO
+infracoes;infracoes_L2;2017-2018;num_br_infracao;13379992;0.00;134;0;80
+infracoes;infracoes_L2;2017-2018;num_km_infracao;13379992;0.00;1133;0;999
+infracoes;infracoes_L2;2017-2018;nom_municipio;13379992;0.01;2352;ABADIA DE GOIAS;ZE DOCA
+infracoes;infracoes_L2;2017-2018;cod_infracao;13379992;0.00;383;50100;76332
+infracoes;infracoes_L2;2017-2018;descricao_abreviada;13379992;0.00;383;Abandonar na via objetos ou substâncias;Utilizar o pisca-alerta, exceto em imobilizações ou situações de emergência
+infracoes;infracoes_L2;2017-2018;enquadramento;13379992;0.00;220;162 I;253-A, § 1º
+infracoes;infracoes_L2;2017-2018;data_inicio_vigencia;13379992;0.00;2;2016-11-01;2018-05-26
+infracoes;infracoes_L2;2017-2018;data_fim_vigencia;13379992;54.98;3;2018-05-25;NA
+infracoes;infracoes_L2;2017-2018;med_realizada;13379992;2.52;14789;0.00;9996.00
+infracoes;infracoes_L2;2017-2018;med_considerada;13379992;2.52;14826;-0.03;9996.00
+infracoes;infracoes_L2;2017-2018;exc_verificado;13379992;2.52;9418;-0.03;9997.00
+infracoes;infracoes_L2;2017-2018;especie;13379992;50.09;7;CARGA;TRAÇÃO
+infracoes;infracoes_L2;2017-2018;nome_veiculo_marca;13379992;53.88;5043;AGRALE/10000;YAMAHA/YZF R3 AB
+infracoes;infracoes_L2;2017-2018;nom_modelo_veiculo;13379992;1.11;37526;	01042076380;þ4CG 150 TITAN E
+infracoes;infracoes_L2;2017-2018;hora;13379992;0.00;86905;00:00:00;NA
+infracoes;infracoes_L3;2019-2019;numero_do_auto;5742110;0.00;5652348;0000014c698c653;fffffb5bdc8e4d2
+infracoes;infracoes_L3;2019-2019;data_da_infracao_dd_mm_aaaa;5742110;0.00;344;2019-01-01;2019-12-31
+infracoes;infracoes_L3;2019-2019;indicador_de_abordagem;5742110;0.00;2;C;S
+infracoes;infracoes_L3;2019-2019;assinatura_do_auto;5742110;0.00;2;N;S
+infracoes;infracoes_L3;2019-2019;indicador_veiculo_estrangeiro;5742110;0.00;2;N;S
+infracoes;infracoes_L3;2019-2019;sentido_trafego;5742110;0.00;3;/;D
+infracoes;infracoes_L3;2019-2019;uf_placa;5742110;0.00;42;-1;WV
+infracoes;infracoes_L3;2019-2019;uf_infracao;5742110;0.00;26;AC;TO
+infracoes;infracoes_L3;2019-2019;br_infracao;5742110;0.00;123;010;495
+infracoes;infracoes_L3;2019-2019;km_infracao;5742110;0.00;1121;0;999
+infracoes;infracoes_L3;2019-2019;municipio;5742110;0.00;2129;ABADIA DE GOIAS;ZE DOCA
+infracoes;infracoes_L3;2019-2019;codigo_da_infracao;5742110;0.00;372;50100;76332
+infracoes;infracoes_L3;2019-2019;descricao_abreviada_infracao;5742110;0.00;378;Abandonar na via objetos ou substâncias;Utilizar o pisca-alerta, exceto em imobilizações ou situações de emergência
+infracoes;infracoes_L3;2019-2019;enquadramento_da_infracao;5742110;0.00;228;162 I;253-A, § 1º
+infracoes;infracoes_L3;2019-2019;inicio_vigencia_da_infracao;5742110;0.00;3;2016-11-01;2019-10-07
+infracoes;infracoes_L3;2019-2019;fim_vigencia_infracao;5742110;99.99;1;2019-10-06;2019-10-06
+infracoes;infracoes_L3;2019-2019;medicao_infracao;5742110;0.00;5;Alcoolemia;Veiculo
+infracoes;infracoes_L3;2019-2019;descricao_especie_veiculo;5742110;0.00;8;-1;TRAÇÃO
+infracoes;infracoes_L3;2019-2019;descricao_marca_veiculo;5742110;0.00;6434;-1;YAMAHA/YZF R3 ABS
+infracoes;infracoes_L3;2019-2019;hora_infracao;5742110;0.00;24;0;9
+infracoes;infracoes_L3;2019-2019;medicao_considerada;5742110;0.00;9419;0.00;99.00
+infracoes;infracoes_L3;2019-2019;excesso_verificado;5742110;0.00;6356;0.00;997.00
+infracoes;infracoes_L4;2020-2020;numero_do_auto;483759;0.00;489823;000000ec92aa2e1;ffffdc892fa8bec
+infracoes;infracoes_L4;2020-2020;data_da_infracao_dd_mm_aaaa;483759;0.00;31;2020-01-01;2020-01-31
+infracoes;infracoes_L4;2020-2020;indicador_de_abordagem;483759;0.00;2;C;S
+infracoes;infracoes_L4;2020-2020;assinatura_do_auto;483759;0.00;2;N;S
+infracoes;infracoes_L4;2020-2020;indicador_veiculo_estrangeiro;483759;0.00;2;N;S
+infracoes;infracoes_L4;2020-2020;sentido_trafego;483759;0.00;2;C;D
+infracoes;infracoes_L4;2020-2020;uf_placa;483759;0.00;28;'-1;TO
+infracoes;infracoes_L4;2020-2020;uf_infracao;483759;0.00;26;AC;TO
+infracoes;infracoes_L4;2020-2020;br_infracao;483759;0.00;115;010;495
+infracoes;infracoes_L4;2020-2020;km_infracao;483759;0.00;1004;0;999
+infracoes;infracoes_L4;2020-2020;municipio;483759;0.00;1718;ABADIA DE GOIAS;ZE DOCA
+infracoes;infracoes_L4;2020-2020;codigo_da_infracao;483759;0.00;324;50100;76332
+infracoes;infracoes_L4;2020-2020;descricao_abreviada_infracao;483759;0.00;324;Abandonar na via objetos ou substâncias;Utilizar o pisca-alerta, exceto em imobilizações ou situações de emergência
+infracoes;infracoes_L4;2020-2020;enquadramento_da_infracao;483759;0.00;207;162 I;253-A
+infracoes;infracoes_L4;2020-2020;inicio_vigencia_da_infracao;483759;0.00;3;2016-11-01;2019-10-07
+infracoes;infracoes_L4;2020-2020;fim_vigencia_infracao;483759;0.00;1;NA;NA
+infracoes;infracoes_L4;2020-2020;medicao_infracao;483759;0.00;5;Alcoolemia;Veiculo
+infracoes;infracoes_L4;2020-2020;descricao_especie_veiculo;483759;0.00;8;'-1;TRAÇÃO
+infracoes;infracoes_L4;2020-2020;descricao_marca_veiculo;483759;0.00;2301;'-1;YAMAHA/YS150 FAZER SED
+infracoes;infracoes_L4;2020-2020;hora_infracao;483759;0.00;24;0;9
+infracoes;infracoes_L4;2020-2020;medicao_considerada;483759;0.00;1406;0;99920
+infracoes;infracoes_L4;2020-2020;excesso_verificado;483759;0.00;1198;0;996
+infracoes;infracoes_L4;2020-2020;qtd_infracoes;483759;0.00;1;1;1
+infracoes;infracoes_L5;2020-2021;numero_do_auto;9940077;0.00;9899011;000000afc79aa4a;fffffea42725c80
+infracoes;infracoes_L5;2020-2021;data_da_infracao_dd_mm_aaaa;9940077;0.00;684;2020-02-01;2021-12-31
+infracoes;infracoes_L5;2020-2021;indicador_de_abordagem;9940077;0.00;2;C;S
+infracoes;infracoes_L5;2020-2021;assinatura_do_auto;9940077;0.00;2;N;S
+infracoes;infracoes_L5;2020-2021;indicador_veiculo_estrangeiro;9940077;0.00;3;N;S
+infracoes;infracoes_L5;2020-2021;sentido_trafego;9940077;0.00;3;/;D
+infracoes;infracoes_L5;2020-2021;uf_infracao;9940077;0.00;26;AC;TO
+infracoes;infracoes_L5;2020-2021;br_infracao;9940077;0.00;138;010;80
+infracoes;infracoes_L5;2020-2021;km_infracao;9940077;0.00;1183;0;999
+infracoes;infracoes_L5;2020-2021;municipio;9940077;0.00;2372;ABADIA DE GOIAS;ZORTEA
+infracoes;infracoes_L5;2020-2021;codigo_da_infracao;9940077;0.00;383;50100;77302
+infracoes;infracoes_L5;2020-2021;descricao_abreviada_infracao;9940077;0.00;391;Abandonar na via objetos ou substâncias;Utilizar o pisca-alerta, exceto em imobilizações ou situações de emergência
+infracoes;infracoes_L5;2020-2021;enquadramento_da_infracao;9940077;0.00;233;162 I;253-A, § 1º
+infracoes;infracoes_L5;2020-2021;inicio_vigencia_da_infracao;9940077;0.00;7;2000-01-01;2021-08-09
+infracoes;infracoes_L5;2020-2021;fim_vigencia_infracao;9940077;0.00;2;2014-10-31;NA
+infracoes;infracoes_L5;2020-2021;medicao_infracao;9940077;0.00;5;Alcoolemia;Veiculo
+infracoes;infracoes_L5;2020-2021;descricao_especie_veiculo;9940077;0.00;9;'-1;TRAÇÃO
+infracoes;infracoes_L5;2020-2021;descricao_marca_veiculo;9940077;0.00;12762;'-1;ZIG 50
+infracoes;infracoes_L5;2020-2021;hora_infracao;9940077;0.00;24;0;9
+infracoes;infracoes_L5;2020-2021;medicao_considerada;9940077;0.00;14651;-0,03;99992
+infracoes;infracoes_L5;2020-2021;excesso_verificado;9940077;0.00;10023;-0,03;9993
+infracoes;infracoes_L5;2020-2021;qtd_infracoes;9940077;0.00;2;1;2
+infracoes;infracoes_L6;2025-2025;numero_do_auto;967342;0.00;953300;000035135253d41;fffff9144f166cf
+infracoes;infracoes_L6;2025-2025;data_da_infracao_dd_mm_aaaa;967342;0.00;31;2025-01-01;2025-01-31
+infracoes;infracoes_L6;2025-2025;indicador_de_abordagem;967342;0.00;2;C;S
+infracoes;infracoes_L6;2025-2025;assinatura_do_auto;967342;0.00;3;N;S
+infracoes;infracoes_L6;2025-2025;sentido_trafego;967342;0.00;2;C;D
+infracoes;infracoes_L6;2025-2025;uf_infracao;967342;0.00;26;AC;TO
+infracoes;infracoes_L6;2025-2025;br_infracao;967342;0.00;112;010;495
+infracoes;infracoes_L6;2025-2025;km_infracao;967342;0.00;1057;0;997
+infracoes;infracoes_L6;2025-2025;municipio;967342;0.00;1597;ABADIA DE GOIAS;XAXIM
+infracoes;infracoes_L6;2025-2025;indicador_veiculo_estrangeiro;967342;0.00;9;99;UY
+infracoes;infracoes_L6;2025-2025;uf_placa;967342;0.00;28;-1;TO
+infracoes;infracoes_L6;2025-2025;descricao_especie_veiculo;967342;0.00;10;CARGA;TRAÇÃO
+infracoes;infracoes_L6;2025-2025;descricao_marca_veiculo;967342;0.00;8516;..;ZANELLA
+infracoes;infracoes_L6;2025-2025;descricao_tipo_veiculo;967342;0.00;28;AUTOMOVEL;UTILITARIO
+infracoes;infracoes_L6;2025-2025;descricao_modelo_veiculo;967342;0.00;13386;..;ÔNIX
+infracoes;infracoes_L6;2025-2025;codigo_da_infracao;967342;0.00;338;50100;78110
+infracoes;infracoes_L6;2025-2025;descricao_abreviada_infracao;967342;0.00;344;Abandonar na via objetos ou substâncias;Utilizar o pisca-alerta, exceto em imobilizações ou situações de emergência
+infracoes;infracoes_L6;2025-2025;enquadramento_da_infracao;967342;0.00;322;162 I;art. 278, § único  c/c 210
+infracoes;infracoes_L6;2025-2025;inicio_vigencia_da_infracao;967342;0.00;14;2016-11-01;2024-11-01
+infracoes;infracoes_L6;2025-2025;fim_vigencia_infracao;967342;0.00;1;NA;NA
+infracoes;infracoes_L6;2025-2025;medicao_infracao;967342;0.00;12;Alcoolemia;Veiculo
+infracoes;infracoes_L6;2025-2025;hora_infracao;967342;0.00;24;0;9
+infracoes;infracoes_L6;2025-2025;medicao_considerada;967342;0.00;1718;0;NA
+infracoes;infracoes_L6;2025-2025;excesso_verificado;967342;0.00;1607;0;NA
+infracoes;infracoes_L6;2025-2025;qtd_infracoes;967342;0.00;1;1;1
+infracoes;infracoes_L6;2022-2025;numero_do_auto;28029159;0.00;29313098;000000706ca18a5;ffffffcbf442c31
+infracoes;infracoes_L6;2022-2025;data_da_infracao_dd_mm_aaaa;28029159;0.00;1454;2022-01-01;2025-12-31
+infracoes;infracoes_L6;2022-2025;indicador_de_abordagem;28029159;0.00;2;C;S
+infracoes;infracoes_L6;2022-2025;assinatura_do_auto;28029159;0.00;3;N;S
+infracoes;infracoes_L6;2022-2025;sentido_trafego;28029159;0.00;2;C;D
+infracoes;infracoes_L6;2022-2025;uf_infracao;28029159;0.00;26;AC;TO
+infracoes;infracoes_L6;2022-2025;br_infracao;28029159;0.00;147;010;80
+infracoes;infracoes_L6;2022-2025;km_infracao;28029159;0.00;1231;0;999
+infracoes;infracoes_L6;2022-2025;municipio;28029159;0.00;2560;ABADIA DE GOIAS;ZE DOCA
+infracoes;infracoes_L6;2022-2025;indicador_veiculo_estrangeiro;28029159;0.00;13;/;VE
+infracoes;infracoes_L6;2022-2025;uf_placa;28029159;0.00;92;'-1;TO
+infracoes;infracoes_L6;2022-2025;descricao_especie_veiculo;28029159;0.00;15;'-1;TRAÇÃO
+infracoes;infracoes_L6;2022-2025;descricao_marca_veiculo;28029159;0.00;19293;'-1;ÔNIBUS
+infracoes;infracoes_L6;2022-2025;descricao_tipo_veiculo;28029159;0.00;34;AUTOMOVEL;UTILITARIO
+infracoes;infracoes_L6;2022-2025;descricao_modelo_veiculo;28029159;0.00;44165;'- I/MOTOR-CASA CAMINHAO;ômega gls 1996
+infracoes;infracoes_L6;2022-2025;codigo_da_infracao;28029159;0.00;399;50100;78110
+infracoes;infracoes_L6;2022-2025;descricao_abreviada_infracao;28029159;0.00;447;Abandonar na via objetos ou substâncias;Utilizar o pisca-alerta, exceto em imobilizações ou situações de emergência
+infracoes;infracoes_L6;2022-2025;enquadramento_da_infracao;28029159;0.00;480;162 I;art. 278, § único  c/c 210
+infracoes;infracoes_L6;2022-2025;inicio_vigencia_da_infracao;28029159;0.00;18;2016-11-01;2024-11-01
+infracoes;infracoes_L6;2022-2025;fim_vigencia_infracao;28029159;0.00;1;NA;NA
+infracoes;infracoes_L6;2022-2025;medicao_infracao;28029159;0.00;20;Alcoolemia;Veiculo
+infracoes;infracoes_L6;2022-2025;hora_infracao;28029159;0.00;24;0;9
+infracoes;infracoes_L6;2022-2025;medicao_considerada;28029159;0.00;30395;0;NA
+infracoes;infracoes_L6;2022-2025;excesso_verificado;28029159;0.00;18127;0;NA
+infracoes;infracoes_L6;2022-2025;qtd_infracoes;28029159;0.00;1;1;1

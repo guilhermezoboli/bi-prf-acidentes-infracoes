@@ -1,0 +1,33 @@
+# ---------------------------------------------------------------
+# .gitignore - BI PRF
+# Só vai para o GitHub o que é necessário para executar o trabalho.
+# ---------------------------------------------------------------
+
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# Dados grandes ou regeneráveis pelo ETL
+# (os brutos são baixados à mão; ver README, "Como reproduzir")
+dados/brutos/
+dados/intermediarios/
+dados/logs/
+
+# Material de apresentação e documentos de referência (fora do repositório)
+apresentacoes/
+referencias/
+/*.pdf
+
+# Power BI: cópias de segurança e configurações locais
+dashboards/backup/
+.pbi/localSettings.json
+.pbi/cache.abf
+
+# Arquivos temporários do Office/Windows e de editores
+~$*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/

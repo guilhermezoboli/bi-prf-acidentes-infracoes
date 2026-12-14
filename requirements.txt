@@ -1,0 +1,3 @@
+# Dependências do projeto (novas bibliotecas entram aqui conforme as etapas avançam)
+duckdb>=1.4
+psycopg[binary]>=3.2   # conexão com o PostgreSQL (passo 05_carga.py)
